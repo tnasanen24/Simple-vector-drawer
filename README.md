@@ -1,4 +1,4 @@
-# A simple vector drawing tool made with QT.
+# A simple vector drawing tool made with C++ (QT).
 
 Stores drawn vectors in memory and displays them on screen.
 
